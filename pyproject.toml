@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pcounter"
+version = "0.1.0"
+description = "Cuenta regresiva de días para eventos, con interfaz gráfica y línea de comandos"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+pcounter = "pcounter.presentation.cli:main"
+
+[project.gui-scripts]
+pcounter-gui = "pcounter.presentation.gui.main_window:main"
+
+[tool.setuptools.packages.find]
+include = ["pcounter*"]
